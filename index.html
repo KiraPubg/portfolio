@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/fonts.css" />
+  </head>
+  <body>
+    <div class="mask"></div>
+    <header class="header bg-primary" id="header">
+      <a class="header__logo" href="#">
+        <img src="./img/logo.png" alt="Logo" />
+      </a>
+      <ul class="header__nav">
+        <li class="header__nav-item" data-to="#home">
+          <div>Home</div>
+        </li>
+
+        <li class="header__nav-item" data-to="#about">
+          <div>About me</div>
+        </li>
+        <li class="header__nav-item" data-to="#services">
+          <div>Services</div>
+        </li>
+        <li class="header__nav-item" data-to="#skills">
+          <div>Skills</div>
+        </li>
+        <li class="header__nav-item" data-to="#contact">
+          <div>Contact</div>
+        </li>
+      </ul>
+      <a
+        class="header__link link"
+        href="https://t.me/Ne3vozhMenya"
+        target="_blank"
+        >Hire me</a
+      >
+      <button class="header__burger">
+        <img class="open" src="./img/hamburger.svg" alt="" />
+        <img class="close" src="./img/close.png" alt="" />
+      </button>
+    </header>
+    <section class="section hero" id="home">
+      <div class="hero__info">
+        <div class="hero__info-main">
+          <h4 class="hero__title orange"><span>Hi, It's me</span></h4>
+          <h1 class="hero__name">Mukhamedali</h1>
+          <h2 class="hero__about orange">
+            And I'm a <span>Frontend Developer</span>
+          </h2>
+          <p class="hero__desc">
+            I specialize in creating scalable web applications and effective
+            technical solutions.
+          </p>
+        </div>
+        <ul class="hero__links">
+          <li class="hero__links-item">
+            <a href="https://www.instagram.com/drag.nk/" target="_blank">
+              <img src="./img/instagram.svg" alt="instagram icon" />
+            </a>
+          </li>
+          <li class="hero__links-item">
+            <a href="https://www.t.me/Ne3vozhMenya" target="_blank">
+              <img src="./img/telegram.svg" alt="telegram icon" />
+            </a>
+          </li>
+          <li class="hero__links-item">
+            <a href="https://github.com/KiraPubg" target="_blank">
+              <img src="./img/github.svg" alt="github icon" />
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="hero__img">
+        <img src="./img/hero.png" alt="hero" />
+      </div>
+    </section>
+    <section class="section about bg-primary" id="about">
+      <div class="section__title-wrapper">
+        <h3 class="about__title section__title orange line">
+          About <span>me</span>
+        </h3>
+      </div>
+
+      <div class="about__wrapper section__wrapper">
+        <div class="about__img">
+          <img src="./img/i.png" alt="My photo" />
+        </div>
+        <div class="about__info">
+          <h4 class="about__info-title">Frontend React Developer</h4>
+          <p class="about__info-desc">
+            I’m a passionate Frontend React Developer who enjoys creating
+            interactive and visually appealing web applications. I focus on
+            writing clean, maintainable code and delivering great user
+            experiences. I like learning new tools, improving UI/UX, and staying
+            up to date with modern frontend technologies.
+          </p>
+          <a class="about__info-link link" href="#">Read More...</a>
+        </div>
+      </div>
+    </section>
+    <section class="section services" id="services">
+      <div class="section__title-wrapper">
+        <h3 class="section__title services__title orange line">
+          My <span>Services</span>
+        </h3>
+      </div>
+      <div class="services__cards">
+        <div class="services__card">
+          <img
+            class="services__card-img"
+            src="./img/web.svg"
+            alt="Web Development"
+          />
+          <h4 class="services__card-title">Web Development</h4>
+          <p class="services__card-desc">
+            provide web development services by creating modern, fast, and
+            responsive websites and web applications. I use up-to-date
+            technologies and focus on user experience, performance, and clean
+            code. The result is a reliable, well-structured product that is
+            ready to grow and scale.
+          </p>
+        </div>
+        <div class="services__card">
+          <img class="services__card-img" src="./img/mobile.svg" alt="Mobile" />
+          <h4 class="services__card-title">Adaptation & Redesign</h4>
+          <p class="services__card-desc">
+            I provide services for adapting and redesigning existing websites. I
+            improve the visual style, update layouts, and adapt websites for
+            different screen sizes and devices. My goal is to enhance usability,
+            modernize the appearance, and ensure stable and reliable website
+            performance.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="section skills bg-primary" id="skills">
+      <div class="section__title-wrapper">
+        <h3 class="section__title skills__title orange line">
+          My <span>Skills</span>
+        </h3>
+      </div>
+      <div class="section__wrapper">
+        <ul class="skills__list">
+          <li class="skills__item">
+            <h5 class="skills__item-title">React</h5>
+            <div class="skills__progressbar">
+              <span></span>
+            </div>
+            <p class="skills__progressbar-percent">90%</p>
+          </li>
+          <li class="skills__item">
+            <h5 class="skills__item-title">Vue 3</h5>
+            <div class="skills__progressbar">
+              <span></span>
+            </div>
+            <p class="skills__progressbar-percent">50%</p>
+          </li>
+          <li class="skills__item">
+            <h5 class="skills__item-title">HTML - 5</h5>
+            <div class="skills__progressbar">
+              <span></span>
+            </div>
+            <p class="skills__progressbar-percent">100%</p>
+          </li>
+          <li class="skills__item">
+            <h5 class="skills__item-title">CSS - 3</h5>
+            <div class="skills__progressbar">
+              <span></span>
+            </div>
+            <p class="skills__progressbar-percent">90%</p>
+          </li>
+          <li class="skills__item">
+            <h5 class="skills__item-title">JavaScript</h5>
+            <div class="skills__progressbar">
+              <span></span>
+            </div>
+            <p class="skills__progressbar-percent">90%</p>
+          </li>
+          <li class="skills__item">
+            <h5 class="skills__item-title">Scss</h5>
+            <div class="skills__progressbar">
+              <span></span>
+            </div>
+            <p class="skills__progressbar-percent">90%</p>
+          </li>
+          <li class="skills__item">
+            <h5 class="skills__item-title">Adobe Photoshop</h5>
+            <div class="skills__progressbar">
+              <span></span>
+            </div>
+            <p class="skills__progressbar-percent">70%</p>
+          </li>
+          <li class="skills__item">
+            <h5 class="skills__item-title">Figma</h5>
+            <div class="skills__progressbar">
+              <span></span>
+            </div>
+            <p class="skills__progressbar-percent">80%</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="section portfolio">
+      <div class="section__title-wrapper">
+        <h3 class="section__title skills__title line">Portfolio</h3>
+      </div>
+      <div class="section__wrapper">
+        <ul class="portfolio__cards">
+          <li class="portfolio__cards-item">
+            <a href="https://kirapubg.github.io/ha0w9eQsz/" target="_blank">
+              <img src="./img/portfolio/krovlya.png" alt="img" />
+            </a>
+          </li>
+          <li class="portfolio__cards-item">
+            <a href="https://kirapubg.github.io/Kyrgyzstan/" target="_blank">
+              <img src="./img/portfolio/kyrgyzstan.png" alt="img" />
+            </a>
+          </li>
+          <li class="portfolio__cards-item">
+            <a href="https://kirapubg.github.io/humb/" target="_blank">
+              <img src="./img/portfolio/burger.png" alt="img" />
+            </a>
+          </li>
+          <li class="portfolio__cards-item">
+            <a href="https://kirapubg.github.io/st/" target="_blank">
+              <img src="./img/portfolio/styazhka.png" alt="img" />
+            </a>
+          </li>
+          <li class="portfolio__cards-item" target="_blank">
+            <a href="https://kirapubg.github.io/WorkService/">
+              <img src="./img/portfolio/workeurop.png" alt="img" />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="section contact bg-primary" id="contact">
+      <div class="section__title-wrapper">
+        <h3 class="section__title contact__title line">Contact</h3>
+      </div>
+      <ul class="contact__links">
+        <li class="contact__links-item">
+          <img src="./img/phone.svg" alt="phone" />
+          <a href="tel:+996226021498" target="_blank">+996226021498</a>
+        </li>
+        <li class="contact__links-item">
+          <img src="./img/mail.svg" alt="mail" />
+          <a href="mailto:dragnilnatsu495@gmail.com" target="_blank"
+            >dragnilnatsu495@gmail.com</a
+          >
+        </li>
+        <li class="contact__links-item">
+          <img src="./img/location.svg" alt="location" />
+          <a href="https://maps.app.goo.gl/fJYCNoKJyAyEeMom6" target="_blank"
+            >Kyrgyzstan, Kyzyl-kya</a
+          >
+        </li>
+      </ul>
+    </section>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
